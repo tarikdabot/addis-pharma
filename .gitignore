@@ -1,0 +1,4 @@
+# put all secrets and sensitive data here
+node_modules/
+.env
+uploads/
